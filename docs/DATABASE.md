@@ -91,6 +91,8 @@ User
     │          │
     │          └── Group Members
     │
+    ├── Recurring Expenses (1:N)
+    │
     └── Expenses (1:N)
                │
                └── Receipts

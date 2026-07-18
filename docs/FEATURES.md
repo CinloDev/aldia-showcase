@@ -30,6 +30,7 @@ Su objetivo es responder rápidamente preguntas como:
 - Gastos compartidos.
 - Proyección mensual.
 - Resumen de ahorro.
+- Alertas de próximos vencimientos (dinámicas).
 - Gastos por categoría.
 - Historial reciente.
 - Gráficos interactivos.
@@ -193,9 +194,15 @@ Permite identificar rápidamente los días con mayor actividad y consultar el de
 
 ## Funcionalidades
 
-- Visualización mensual.
+- Visualización mensual localizada (en español).
 - Navegación entre meses.
 - Consulta de movimientos por día.
+- Diferenciación visual entre días con vencimientos y días con gastos regulares.
+- Configuración de Gastos Fijos (Vencimientos) con frecuencias personalizadas (mensual, bimestral, anual, etc.).
+- Proyección inteligente de vencimientos en base a su fecha de inicio y frecuencia.
+- Panel desplegable para listar, editar y eliminar vencimientos configurados.
+- Acceso rápido al detalle de cada gasto.
+- Organización temporal de la información financiera.
 - Acceso rápido al detalle de cada gasto.
 - Organización temporal de la información financiera.
 
@@ -203,6 +210,7 @@ Permite identificar rápidamente los días con mayor actividad y consultar el de
 
 - Comprender cuándo se producen los mayores gastos.
 - Detectar patrones de consumo.
+- Evitar recargos por mora en pagos de servicios gracias a las proyecciones.
 - Facilitar consultas históricas.
 
 ---
@@ -376,7 +384,6 @@ Actualmente la plataforma continúa evolucionando con nuevas características or
 
 Entre las próximas mejoras previstas se encuentran:
 
-- Gastos recurrentes.
 - Reportes PDF.
 - OCR para comprobantes.
 - Integraciones bancarias.

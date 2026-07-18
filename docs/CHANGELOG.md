@@ -6,6 +6,22 @@ Este documento registra las principales funcionalidades, mejoras y cambios relev
 
 ---
 
+# v0.2.0 - Calendar & Dashboard Upgrades
+
+## ✨ Added
+
+### 📅 Calendar
+- Localización al español para nombres de meses y días.
+- Indicador visual azul para identificar días con gastos regulares.
+- Panel de configuración (acordeón) para listar, editar y eliminar Gastos Fijos (Vencimientos).
+- Gastos fijos con frecuencias configurables (Mensual, Bimestral, Trimestral, Semestral, Anual).
+- Fecha de inicio configurable para proyecciones exactas de los vencimientos.
+
+### 📊 Dashboard
+- Alerta dinámica de "Próximo Vencimiento" si existe un pago programado en los próximos 7 días, reemplazando a "Último Pago".
+
+---
+
 # v0.1.0 - Production Release
 
 ## 🚀 Initial Launch
